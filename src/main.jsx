@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./style.css";
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = import.meta.env.VITE_API_URL || "https://tangi-fuel-backend.vercel.app";
 function cleanUid(uid) {
   return String(uid || "")
     .replace(/[^0-9a-fA-F]/g, "")

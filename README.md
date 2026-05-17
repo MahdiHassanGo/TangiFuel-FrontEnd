@@ -47,9 +47,9 @@ An RFID fuel transaction dashboard built with React and Vite. This application p
 3. **Set up environment variables**
    Create a `.env` file in the project root:
    ```
-   VITE_API_URL=http://localhost:5000
+   VITE_API_URL=https://tangi-fuel-backend.vercel.app
    ```
-   (The app defaults to `http://localhost:5000` if not specified)
+   (The app defaults to `https://tangi-fuel-backend.vercel.app` if not specified)
 
 4. **Start development server**
    ```bash
